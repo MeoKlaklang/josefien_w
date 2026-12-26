@@ -7,15 +7,15 @@ function AppointmentPage() {
 			id: "intake",
 			title: "Kennismakingsgesprek",
 			description: "Een eerste gesprek om kennis te maken, stil te staan bij wat er speelt en samen te bekijken wat je nodig hebt.",
-			duration: "45 minuten",
-			price: "€70",
+			duration: "50 minuten",
+			price: "€75",
 		},
 		{
 			id: "followup",
 			title: "Vervolggesprek",
 			description: "Voor wanneer je al eerder bij Josefien bent geweest en graag een volgende afspraak wil inplannen.",
-			duration: "45 minuten",
-			price: "€70",
+			duration: "50 minuten",
+			price: "€75",
 		},
 	];
 

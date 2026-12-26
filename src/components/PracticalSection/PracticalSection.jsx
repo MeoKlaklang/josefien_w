@@ -12,9 +12,7 @@ function PracticalSection() {
               <h3 className="practical-card-title">Afspraak</h3>
 
               <p>
-                Een afspraak vraag je <strong>online aan</strong>: je kiest zelf
-                een moment dat past, en bellen kan altijd. Je krijgt binnen twee
-                dagen bevestiging.
+                Je kan eenvoudig<strong>online een afspraak maken</strong> en kiest daarbij zelf een moment dat voor jou past.
               </p>
 
               <a href="/afspraak" className="practical-card-button">
@@ -27,12 +25,11 @@ function PracticalSection() {
               <h3 className="practical-card-title">Consult</h3>
 
               <p>
-                Consultaties vinden plaats op afspraak en duren ongeveer
-                45 minuten.
+                Consultaties vinden plaats op afspraak en duren 50 minuten.
               </p>
 
               <p className="practical-highlight-text">
-                Het tarief bedraagt €70 per consultatie.
+                Het tarief bedraagt €75 per consultatie.
               </p>
 
               <p>

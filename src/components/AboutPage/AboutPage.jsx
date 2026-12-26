@@ -2,49 +2,63 @@ import "./AboutPage.css";
 
 function AboutPage() {
 	return (
-		<section className="about-page">
-			{/* INTRO */}
-			<div className="about-hero container">
-				<div className="about-title-row">
-					<h1>Hoi! Ik ben Josefien</h1>
+		<main className="about-page">
+			<section className="about-hero">
+				<div className="container">
+					<div className="about-title-row">
+						<h1>Over mij</h1>
 
-					<p className="about-role">
-						<span>Klinisch Psycholoog</span>
-					</p>
-				</div>
-
-				<div className="about-main-grid">
-					<div className="about-photo">
-						<img src="/images/josefien.png" alt="Josefien" />
-					</div>
-
-					<div className="about-text">
-						<p>
-							Als tiener dacht ik vaak na over mijn toekomst: “Wie wil ik zijn?”, “Wat wil ik worden?”, “Wat wil ik bereiken?” enzovoort. Het werd mij helemaal duidelijk wanneer ik in het secundair onderwijs voor één uurtje per week het vak
-							Psychologie kreeg.
+						<p className="about-role">
+							<span>Ik ben Josefien, het gezicht achter De Jowa.</span>
 						</p>
+					</div>
 
-						<p>Ik kan met veel zekerheid zeggen dat deze lessen mijn interesse hebben gewekt. Ik begon buiten de schooluren veel te lezen en mij verder te verdiepen in psychologie.</p>
+					<div className="about-main-grid">
+						<div className="about-photo">
+							<img src="/images/josefien-profiel.jpeg" alt="Josefien, klinisch psycholoog bij De Jowa" />
+						</div>
 
-						<p>Vandaag begeleid ik mensen vanuit een warme, open en betrokken houding. Ik vind het belangrijk om niet alleen naar klachten te kijken, maar naar de persoon als geheel.</p>
+						<div className="about-text">
+							<p>
+								Aan de KU Leuven behaalde ik mijn masterdiploma in de klinische psychologie, met afstudeerrichting volwassenen en ouderen. Sindsdien blijf ik me verder verdiepen en bijscholen, zodat ik mijn kennis en vaardigheden verder kan
+								ontwikkelen en mijn begeleiding kan afstemmen op verschillende hulpvragen. Zo verdiep ik me onder andere in Acceptance and Commitment Therapy (ACT) en emotiegerichte relatietherapie (EFT). Ook EMDR, een vorm van traumatherapie, zal in
+								de toekomst deel uitmaken van mijn verdere opleidingstraject.
+							</p>
+
+							<p>
+								Naast mijn zelfstandige praktijk werk ik deeltijds in een Centrum voor Geestelijke Gezondheidszorg (CGG). Daar begeleid ik mensen met uiteenlopende achtergronden en hulpvragen. Die ervaring biedt me de mogelijkheid om met
+								verschillende moeilijkheden en levensverhalen in aanraking te komen en mijn kijk op psychologische begeleiding verder te verruimen.
+							</p>
+
+							<p>
+								In mijn werk vind ik het belangrijk om met een open blik naar mensen te kijken en verder te kijken dan de klachten of moeilijkheden waarmee iemand zich aanmeldt. Iedereen brengt een eigen verhaal en ervaringen mee. Ik vind het dan ook
+								belangrijk om aandacht te hebben voor de persoon achter de hulpvraag en samen te zoeken naar wat aansluit bij diens noden en behoeften.
+							</p>
+
+							<p>
+								Een open en respectvolle samenwerking vormt daarbij de basis. Feedback krijgt hierin een belangrijke plaats. Ik vind het waardevol om te horen hoe iemand de begeleiding ervaart en sta hier ook bewust bij stil. Door hierover in gesprek
+								te gaan en kritisch naar mijn eigen handelen te kijken, blijf ik mezelf als psycholoog verder ontwikkelen.
+							</p>
+						</div>
 					</div>
 				</div>
-			</div>
+			</section>
 
-			{/* EDUCATION / REGISTRATION */}
-			<div className="about-details">
+			{/* OPLEIDING EN ERKENNING */}
+
+			<section className="about-details">
 				<div className="about-details-inner container">
 					<div className="about-detail-column">
 						<h2>Opleiding</h2>
 
 						<div className="about-detail-row">
 							<p>
-								Master in de klinische psychologie:
+								Master in de klinische psychologie
 								<br />
-								volwassenen en ouderen
+								Volwassenen en ouderen
 							</p>
 
-							<span>KU LEUVEN</span>
+							<span>KU Leuven</span>
 						</div>
 					</div>
 
@@ -62,8 +76,8 @@ function AboutPage() {
 						</div>
 					</div>
 				</div>
-			</div>
-		</section>
+			</section>
+		</main>
 	);
 }
 

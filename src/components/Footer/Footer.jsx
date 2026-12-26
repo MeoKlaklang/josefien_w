@@ -23,8 +23,7 @@ function Footer() {
             </Link>
 
             <p className="footer-brand-text">
-              Psychologische begeleiding voor wie even vastloopt,
-              zoekt of wil veranderen.
+              Psychologische begeleiding voor jongeren, volwassenen en koppels.
             </p>
 
             <Link
@@ -57,9 +56,9 @@ function Footer() {
             <p>
               Consultaties op afspraak
               <br />
-              45 minuten
+              50 minuten
               <br />
-              €70 per consultatie
+              €75 per consultatie
             </p>
 
             <Link to="/afspraak">
@@ -73,11 +72,11 @@ function Footer() {
             <h3>Contact</h3>
 
             <p>
-              <strong>De Jowa praktijk</strong>
+              <strong>De Jowa</strong>
               <br />
-              [Straat + nummer]
+              Mechelsesteenweg 500A
               <br />
-              [Postcode] Herent
+              3020 Herent
             </p>
 
             <a href="mailto:info@dejowa.be">

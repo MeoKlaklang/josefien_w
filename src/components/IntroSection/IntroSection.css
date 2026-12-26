@@ -325,39 +325,54 @@
 
 @media (max-width: 768px) {
 
-  /*
-    Mobile: terug onder elkaar.
-  */
-
   .intro-top-row {
     grid-template-columns: 1fr;
+
+    grid-template-areas:
+      "content"
+      "image";
   }
 
-  .intro-top-image {
-    min-height: 0;
-
-    height: 440px;
-  }
-
-  .intro-top-image img {
-    transform: scale(1.05);
-
-    object-position: center;
-  }
-
+  /* EERST DE TEKST */
 
   .intro-top-content {
+    grid-area: content;
+
     padding:
       50px
       var(--page-padding)
-      60px;
+      50px;
   }
 
+  /* DAARNA DE AFBEELDING */
+
+  .intro-top-image {
+    grid-area: image;
+
+    width: 100%;
+    min-height: 0;
+    height: 380px;
+
+    overflow: hidden;
+  }
+
+  .intro-top-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transform: scale(1.05);
+  }
+
+  /* TYPOGRAFIE */
 
   .intro-heading {
     font-size: 40px;
   }
-
 
   .intro-copy {
     margin-top: 20px;
@@ -365,10 +380,8 @@
 
   .intro-copy p {
     font-size: 15px;
-
     line-height: 1.6;
   }
-
 
   .intro-quote {
     align-self: center;
@@ -378,11 +391,9 @@
     font-size: 27px;
   }
 
-
   .intro-button {
     margin-top: 32px;
   }
-
 
   /* ONDERSTE RIJ */
 
@@ -395,21 +406,17 @@
     padding-bottom: 65px;
   }
 
-
   .intro-bottom-content,
   .intro-bottom-image {
     grid-column: 1;
   }
 
-
   .intro-bottom-image {
     justify-content: center;
   }
 
-
   .intro-bottom-image img {
     width: 75%;
-
     max-width: 330px;
   }
 
@@ -422,44 +429,39 @@
 
 @media (max-width: 480px) {
 
-  .intro-top-image {
-    height: 360px;
-  }
-
-
   .intro-top-content {
     padding-top: 42px;
-    padding-bottom: 50px;
+    padding-bottom: 42px;
   }
 
+  .intro-top-image {
+    height: 300px;
+  }
 
   .intro-heading {
     font-size: 36px;
   }
 
-
   .intro-copy p {
     font-size: 14px;
   }
-
 
   .intro-quote {
     font-size: 24px;
   }
 
-
   .intro-button {
     width: 100%;
 
+    box-sizing: border-box;
+
     justify-content: space-between;
   }
-
 
   .intro-bottom-row {
     padding-top: 50px;
     padding-bottom: 55px;
   }
-
 
   .intro-bottom-image img {
     width: 85%;

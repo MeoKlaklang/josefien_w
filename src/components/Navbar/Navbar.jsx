@@ -101,7 +101,7 @@ function Navbar() {
 			<div className="navbar-inner container">
 				{/* LOGO */}
 				<NavLink to="/" className="navbar-logo" aria-label="De Jowa - ga naar home" onClick={closeMobileMenu}>
-					<img src="/images/dejowa-logo.png" alt="De Jowa Psychologische Praktijk" />
+					<img src="/images/logo.png" alt="De Jowa Psychologische Praktijk" />
 				</NavLink>
 
 				{/* DESKTOP NAVIGATION */}

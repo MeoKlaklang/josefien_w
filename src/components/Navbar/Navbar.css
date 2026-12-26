@@ -4,7 +4,6 @@
 
 .navbar {
 	position: fixed;
-
 	top: 0;
 	left: 0;
 
@@ -45,39 +44,31 @@
 	height: 108px;
 
 	display: grid;
-
-	grid-template-columns:
-		1fr
-		auto
-		1fr;
+	grid-template-columns: 1fr auto 1fr;
 
 	align-items: center;
 }
 
 /* =========================================
-   LOGO
-========================================= */
-
-/* =========================================
-   LOGO
+   LOGO - RECTANGULAR
 ========================================= */
 
 .navbar-logo {
 	justify-self: start;
 
-	width: 72px;
-	height: 72px;
+	width: 200px;
+	height: auto;
 
 	display: flex;
 
 	align-items: center;
-	justify-content: center;
+	justify-content: flex-start;
 
 	flex-shrink: 0;
 
-	border-radius: 50%;
+	border-radius: 0;
 
-	overflow: hidden;
+	background-color: transparent;
 
 	transition:
 		transform 0.25s ease,
@@ -85,19 +76,21 @@
 }
 
 .navbar-logo img {
-	width: 100%;
-	height: 100%;
-
 	display: block;
 
-	object-fit: cover;
+	width: 100%;
+	height: auto;
 
-	border-radius: 50%;
+	object-fit: contain;
+	object-position: left center;
+
+	border-radius: 0;
+
+	background-color: transparent;
 }
 
 .navbar-logo:hover {
-	transform: scale(0.96);
-
+	transform: scale(0.98);
 	opacity: 0.9;
 }
 
@@ -145,7 +138,6 @@
 	padding: 13px 21px;
 
 	background-color: var(--yellow);
-
 	color: var(--green-dark);
 
 	border-radius: 4px;
@@ -160,7 +152,6 @@
 
 .navbar-cta:hover {
 	transform: translateY(-2px);
-
 	opacity: 0.9;
 }
 
@@ -252,6 +243,12 @@
 ========================================= */
 
 @media (max-width: 1024px) {
+
+	.navbar-logo {
+		width: 170px;
+		height: auto;
+	}
+
 	.navbar-links {
 		gap: 22px;
 	}
@@ -262,7 +259,6 @@
 
 	.navbar-cta {
 		font-size: 14px;
-
 		padding: 12px 18px;
 	}
 }
@@ -272,9 +268,6 @@
 ========================================= */
 
 @media (max-width: 768px) {
-	/*
-    NAVBAR
-  */
 
 	.navbar-inner {
 		height: 82px;
@@ -285,27 +278,34 @@
 		justify-content: space-between;
 	}
 
-	/*
-    Navbar niet wegschuiven
-    wanneer menu open is.
-  */
-
 	.navbar.navbar-menu-open {
 		transform: translateY(0);
 	}
 
-	/*
-    LOGO
-  */
+	/* =========================================
+	   MOBILE LOGO
+	========================================= */
 
 	.navbar-logo {
-		width: 46px;
-		height: 46px;
+		width: 150px;
+		height: auto;
+
+		border-radius: 0;
 	}
 
-	/*
-    DESKTOP NAV VERBERGEN
-  */
+	.navbar-logo img {
+		display: block;
+
+		width: 100%;
+		height: auto;
+
+		object-fit: contain;
+		object-position: left center;
+
+		border-radius: 0;
+	}
+
+	/* DESKTOP NAV VERBERGEN */
 
 	.navbar-links {
 		display: none;
@@ -315,17 +315,16 @@
 		display: none;
 	}
 
-	/*
-    HAMBURGER TONEN
-  */
+	/* HAMBURGER TONEN */
 
 	.navbar-menu-button {
 		display: block;
+		flex-shrink: 0;
 	}
 
 	/* =========================================
-     MOBILE MENU PANEL
-  ========================================= */
+	   MOBILE MENU PANEL
+	========================================= */
 
 	.navbar-mobile-menu {
 		position: fixed;
@@ -336,8 +335,9 @@
 		width: 100%;
 		height: calc(100dvh - 82px);
 
-		display: flex;
+		box-sizing: border-box;
 
+		display: flex;
 		flex-direction: column;
 
 		padding: 30px var(--page-padding) 26px;
@@ -345,9 +345,7 @@
 		background-color: var(--cream);
 
 		opacity: 0;
-
 		visibility: hidden;
-
 		pointer-events: none;
 
 		transform: translateY(-12px);
@@ -362,21 +360,18 @@
 
 	.navbar-mobile-menu.open {
 		opacity: 1;
-
 		visibility: visible;
-
 		pointer-events: auto;
 
 		transform: translateY(0);
 	}
 
 	/* =========================================
-     MOBILE LINKS
-  ========================================= */
+	   MOBILE LINKS
+	========================================= */
 
 	.navbar-mobile-links {
 		display: flex;
-
 		flex-direction: column;
 	}
 
@@ -384,10 +379,7 @@
 		min-height: 72px;
 
 		display: grid;
-
-		grid-template-columns:
-			45px
-			1fr;
+		grid-template-columns: 45px 1fr;
 
 		align-items: center;
 
@@ -417,24 +409,19 @@
 		line-height: 1;
 	}
 
-	/*
-    ACTIVE PAGE
-  */
+	/* ACTIVE PAGE */
 
 	.navbar-mobile-links a.active > span:last-child {
 		font-weight: 700;
 		font-style: italic;
 	}
 
-	/*
-    SMALL NUMBERS
-  */
+	/* SMALL NUMBERS */
 
 	.mobile-nav-number {
 		font-family: var(--font-body);
 
 		font-size: 10px;
-
 		font-weight: 600;
 
 		letter-spacing: 0.08em;
@@ -443,8 +430,8 @@
 	}
 
 	/* =========================================
-     MOBILE BOTTOM
-  ========================================= */
+	   MOBILE BOTTOM
+	========================================= */
 
 	.navbar-mobile-bottom {
 		margin-top: auto;
@@ -464,12 +451,12 @@
 		line-height: 1.6;
 	}
 
-	/*
-    MOBILE CTA
-  */
+	/* MOBILE CTA */
 
 	.navbar-mobile-cta {
 		width: 100%;
+
+		box-sizing: border-box;
 
 		padding: 16px 18px;
 
@@ -479,13 +466,11 @@
 		justify-content: space-between;
 
 		background-color: var(--yellow);
-
 		color: var(--green-dark);
 
 		border-radius: 4px;
 
 		font-size: 14px;
-
 		font-weight: 600;
 
 		text-decoration: none;
@@ -497,6 +482,12 @@
 ========================================= */
 
 @media (max-width: 480px) {
+
+	.navbar-logo {
+		width: 140px;
+		height: auto;
+	}
+
 	.navbar-mobile-menu {
 		padding-top: 22px;
 	}

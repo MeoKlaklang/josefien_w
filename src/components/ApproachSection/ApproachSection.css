@@ -1,508 +1,530 @@
+/* =========================================
+   SECTION
+========================================= */
+
 .approach-section {
-  width: 100%;
-  background-color: var(--white);
+	width: 100%;
+	background-color: var(--white);
 
-  padding-top: 40px;
-  padding-bottom: 80px;
+	padding-top: 40px;
+	padding-bottom: 80px;
 }
-
 
 /* =========================================
    CONTAINER
 ========================================= */
 
 .approach-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
 }
-
 
 /* =========================================
    TITEL
 ========================================= */
 
 .approach-title {
-  margin: 0 0 55px;
+	margin: 0 0 55px;
 
-  font-family: var(--font-heading);
-  font-size: 52px;
-  font-weight: 700;
-  font-style: normal;
+	font-family: var(--font-heading);
+	font-size: 52px;
+	font-weight: 700;
+	font-style: normal;
 
-  line-height: 1;
+	line-height: 1;
+	text-align: center;
 
-  text-align: center;
-
-  color: var(--green-dark);
+	color: var(--green-dark);
 }
-
 
 /* =========================================
    SLIDER
 ========================================= */
 
 .approach-slider {
-  width: 100%;
+	width: 100%;
 
-  display: grid;
+	display: grid;
 
-  grid-template-columns:
-    50px
-    minmax(0, 1fr)
-    50px;
+	grid-template-columns:
+		50px
+		minmax(0, 1fr)
+		50px;
 
-  gap: 28px;
+	gap: 28px;
 
-  align-items: center;
+	align-items: center;
 }
 
+/* =========================================
+   CARDS WRAPPER
+   Alle slides nemen dezelfde ruimte in
+========================================= */
+
+.approach-cards {
+	width: 100%;
+	max-width: 1080px;
+	min-width: 0;
+
+	margin: 0 auto;
+
+	display: grid;
+}
 
 /* =========================================
    CARD
 ========================================= */
 
 .approach-card {
-  width: 100%;
-  max-width: 1080px;
+	grid-area: 1 / 1;
 
-  margin: 0 auto;
+	width: 100%;
+	min-width: 0;
+	min-height: 450px;
 
-  display: grid;
-  grid-template-columns: 42% 58%;
+	display: grid;
 
-  min-height: 450px;
+	grid-template-columns:
+		minmax(0, 42fr)
+		minmax(0, 58fr);
 
-  overflow: hidden;
+	overflow: hidden;
 
-  border-radius: 14px;
+	border-radius: 14px;
 
-  background-color: var(--green-soft);
+	background-color: var(--green-soft);
+
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+
+	transition: opacity 0.35s ease;
 }
 
+.approach-card.active {
+	opacity: 1;
+	visibility: visible;
+	pointer-events: auto;
+
+	z-index: 1;
+}
 
 /* =========================================
    IMAGE
 ========================================= */
 
 .approach-image {
-  width: 100%;
-  min-height: 450px;
+	position: relative;
 
-  overflow: hidden;
+	width: 100%;
+	min-height: 450px;
+
+	overflow: hidden;
 }
 
 .approach-image img {
-  width: 100%;
-  height: 100%;
+	position: absolute;
 
-  object-fit: cover;
-  object-position: center;
+	inset: 0;
 
-  /*
-    subtiel ingezoomd zoals in je ontwerp
-  */
-  transform: scale(1.03);
+	display: block;
+
+	width: 100%;
+	height: 100%;
+
+	object-fit: cover;
+	object-position: center;
+
+	transform: scale(1.03);
 }
-
 
 /* =========================================
    TEKST RECHTS
 ========================================= */
 
 .approach-content {
-  padding: 65px 70px 40px;
+	min-width: 0;
 
-  display: flex;
-  flex-direction: column;
+	padding: 65px 70px 40px;
 
-  justify-content: space-between;
+	display: flex;
+	flex-direction: column;
+
+	align-items: flex-start;
 }
-
 
 .approach-copy {
-  max-width: 520px;
+	width: 100%;
+	max-width: 520px;
+
+	padding-bottom: 35px;
 }
 
-
 .approach-copy p {
-  margin: 0 0 28px;
+	margin: 0 0 28px;
 
-  font-family: var(--font-body);
+	font-family: var(--font-body);
 
-  font-size: 16px;
-  font-weight: 400;
+	font-size: 16px;
+	font-weight: 400;
 
-  line-height: 1.55;
+	line-height: 1.55;
 
-  color: var(--text);
+	color: var(--text);
+
+	overflow-wrap: break-word;
 }
 
 .approach-copy p:last-child {
-  margin-bottom: 0;
+	margin-bottom: 0;
 }
-
 
 .approach-copy strong {
-  font-weight: 700;
+	font-weight: 700;
 }
-
 
 /* =========================================
    BUTTON
 ========================================= */
 
 .approach-button {
-  align-self: flex-end;
+	align-self: flex-end;
 
-  margin-top: 35px;
+	/* Knop blijft altijd onderaan */
+	margin-top: auto;
 
-  display: inline-flex;
-  align-items: center;
+	display: inline-flex;
 
-  gap: 24px;
+	align-items: center;
+	justify-content: space-between;
 
-  padding: 13px 18px;
+	gap: 24px;
 
-  background-color: var(--yellow);
-  color: var(--green-dark);
+	padding: 13px 18px;
 
-  border-radius: 4px;
+	background-color: var(--yellow);
+	color: var(--green-dark);
 
-  font-size: 14px;
-  font-weight: 600;
+	border-radius: 4px;
 
-  transition:
-    transform 0.2s ease,
-    opacity 0.2s ease;
+	font-size: 14px;
+	font-weight: 600;
+
+	text-decoration: none;
+
+	transition:
+		transform 0.2s ease,
+		opacity 0.2s ease;
 }
-
 
 .approach-button:hover {
-  transform: translateY(-2px);
-
-  opacity: 0.9;
+	transform: translateY(-2px);
+	opacity: 0.9;
 }
-
 
 /* =========================================
    ARROWS
 ========================================= */
 
 .approach-arrow {
-  width: 50px;
-  height: 50px;
+	width: 50px;
+	height: 50px;
 
-  padding: 0;
+	padding: 0;
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
+	justify-self: center;
+	align-self: center;
 
-  background: transparent;
+	display: flex;
 
-  border: none;
+	justify-content: center;
+	align-items: center;
 
-  color: var(--text);
+	background: transparent;
 
-  font-size: 34px;
-  font-weight: 300;
+	border: none;
 
-  cursor: pointer;
+	color: var(--text);
 
-  transition: transform 0.2s ease;
+	font-size: 34px;
+	font-weight: 300;
+
+	cursor: pointer;
+
+	transition: transform 0.2s ease;
 }
-
 
 .approach-arrow-left:hover {
-  transform: translateX(-4px);
+	transform: translateX(-4px);
 }
-
 
 .approach-arrow-right:hover {
-  transform: translateX(4px);
+	transform: translateX(4px);
 }
-
 
 /* =========================================
    DOTS
 ========================================= */
 
 .approach-dots {
-  margin-top: 24px;
+	margin-top: 24px;
 
-  display: flex;
-  align-items: center;
+	display: flex;
+	align-items: center;
 
-  gap: 10px;
+	gap: 10px;
 }
-
 
 .approach-dot {
-  width: 11px;
-  height: 11px;
+	width: 11px;
+	height: 11px;
 
-  padding: 0;
+	padding: 0;
 
-  border: none;
-  border-radius: 50%;
+	border: none;
+	border-radius: 50%;
 
-  background-color: #9a9a91;
+	background-color: #9a9a91;
 
-  cursor: pointer;
+	cursor: pointer;
+
+	transition: background-color 0.2s ease;
 }
-
 
 .approach-dot.active {
-  background-color: var(--text);
+	background-color: var(--text);
 }
-
 
 /* =========================================
    SAMEN
 ========================================= */
 
 .approach-together {
-  margin-top: 52px;
+	margin-top: 52px;
 
-  text-align: center;
+	text-align: center;
 }
-
 
 .approach-together span {
-  position: relative;
+	position: relative;
 
-  display: inline-block;
+	display: inline-block;
 
-  font-family: var(--font-heading);
+	font-family: var(--font-heading);
 
-  font-size: 76px;
-  font-weight: 700;
+	font-size: 76px;
+	font-weight: 700;
 
-  line-height: 0.9;
+	line-height: 0.9;
 
-  color: var(--green-dark);
+	color: var(--green-dark);
 
-  z-index: 1;
+	z-index: 1;
 }
-
 
 .approach-together span::after {
-  content: "";
+	content: "";
 
-  position: absolute;
+	position: absolute;
 
-  left: -6px;
-  right: -6px;
+	left: -6px;
+	right: -6px;
 
-  bottom: -2px;
+	bottom: -2px;
 
-  height: 12px;
+	height: 12px;
 
-  background-color: var(--yellow);
+	background-color: var(--yellow);
 
-  z-index: -1;
+	z-index: -1;
 
-  transform: rotate(-1deg);
+	transform: rotate(-1deg);
 }
-
 
 /* =========================================
    TABLET
 ========================================= */
 
 @media (max-width: 1024px) {
+	.approach-section {
+		padding-top: 30px;
+		padding-bottom: 70px;
+	}
 
-  .approach-section {
-    padding-top: 30px;
-    padding-bottom: 70px;
-  }
+	.approach-title {
+		margin-bottom: 45px;
 
+		font-size: 44px;
+	}
 
-  .approach-title {
-    margin-bottom: 45px;
+	.approach-slider {
+		grid-template-columns:
+			40px
+			minmax(0, 1fr)
+			40px;
 
-    font-size: 44px;
-  }
+		gap: 18px;
+	}
 
+	.approach-card {
+		grid-template-columns:
+			minmax(0, 45fr)
+			minmax(0, 55fr);
 
-  .approach-slider {
-    grid-template-columns:
-      40px
-      minmax(0, 1fr)
-      40px;
+		min-height: 410px;
+	}
 
-    gap: 18px;
-  }
+	.approach-image {
+		min-height: 410px;
+	}
 
+	.approach-content {
+		padding: 40px 30px 35px;
+	}
 
-  .approach-card {
-    grid-template-columns: 45% 55%;
+	.approach-copy p {
+		font-size: 15px;
+	}
 
-    min-height: 410px;
-  }
+	.approach-arrow {
+		width: 40px;
+		height: 40px;
 
+		font-size: 30px;
+	}
 
-  .approach-image {
-    min-height: 410px;
-  }
-
-
-  .approach-content {
-    padding:
-      50px
-      45px
-      35px;
-  }
-
-
-  .approach-copy p {
-    font-size: 15px;
-  }
-
-
-  .approach-together span {
-    font-size: 66px;
-  }
-
+	.approach-together span {
+		font-size: 66px;
+	}
 }
-
 
 /* =========================================
    MOBILE
 ========================================= */
 
 @media (max-width: 768px) {
+	.approach-section {
+		padding-top: 20px;
+		padding-bottom: 60px;
+	}
 
-  .approach-section {
-    padding-top: 20px;
-    padding-bottom: 60px;
-  }
+	.approach-title {
+		margin-bottom: 35px;
 
+		font-size: 40px;
 
-  .approach-title {
-    margin-bottom: 35px;
+		text-align: left;
+		align-self: flex-start;
+	}
 
-    font-size: 40px;
+	.approach-slider {
+		display: block;
+	}
 
-    text-align: left;
+	.approach-arrow {
+		display: none;
+	}
 
-    align-self: flex-start;
-  }
+	.approach-cards {
+		width: 100%;
+	}
 
+	.approach-card {
+		grid-template-columns: minmax(0, 1fr);
 
-  /*
-    Arrows verdwijnen op mobile.
-    Later kunnen we swipe toevoegen.
-  */
-  .approach-slider {
-    display: block;
-  }
+		grid-template-rows: 340px 1fr;
 
+		min-height: 0;
 
-  .approach-arrow {
-    display: none;
-  }
+		border-radius: 12px;
+	}
 
+	.approach-image {
+		height: 340px;
+		min-height: 0;
+	}
 
-  .approach-card {
-    grid-template-columns: 1fr;
+	.approach-content {
+		padding: 38px 28px 30px;
+	}
 
-    min-height: 0;
+	.approach-copy {
+		max-width: none;
 
-    border-radius: 12px;
-  }
+		padding-bottom: 30px;
+	}
 
+	.approach-copy p {
+		font-size: 15px;
+		line-height: 1.6;
+	}
 
-  .approach-image {
-    height: 340px;
+	.approach-button {
+		align-self: flex-start;
 
-    min-height: 0;
-  }
+		margin-top: auto;
+	}
 
+	.approach-dots {
+		margin-top: 20px;
+	}
 
-  .approach-content {
-    padding:
-      38px
-      28px
-      30px;
-  }
+	.approach-together {
+		margin-top: 45px;
+	}
 
-
-  .approach-copy {
-    max-width: none;
-  }
-
-
-  .approach-copy p {
-    font-size: 15px;
-
-    line-height: 1.6;
-  }
-
-
-  .approach-button {
-    align-self: flex-start;
-
-    margin-top: 30px;
-  }
-
-
-  .approach-dots {
-    margin-top: 20px;
-  }
-
-
-  .approach-together {
-    margin-top: 45px;
-  }
-
-
-  .approach-together span {
-    font-size: 58px;
-  }
-
+	.approach-together span {
+		font-size: 58px;
+	}
 }
-
 
 /* =========================================
    KLEINE MOBILE
 ========================================= */
 
 @media (max-width: 480px) {
+	.approach-title {
+		font-size: 36px;
+	}
 
-  .approach-title {
-    font-size: 36px;
-  }
+	.approach-card {
+		grid-template-rows: 280px 1fr;
+	}
 
+	.approach-image {
+		height: 280px;
+	}
 
-  .approach-image {
-    height: 280px;
-  }
+	.approach-content {
+		padding: 30px 22px 26px;
+	}
 
+	.approach-copy p {
+		font-size: 14px;
+	}
 
-  .approach-content {
-    padding:
-      30px
-      22px
-      26px;
-  }
+	.approach-button {
+		width: 100%;
 
+		box-sizing: border-box;
 
-  .approach-copy p {
-    font-size: 14px;
-  }
+		justify-content: space-between;
+	}
 
+	.approach-together span {
+		font-size: 52px;
+	}
+}
 
-  .approach-button {
-    width: 100%;
+/* =========================================
+   REDUCED MOTION
+========================================= */
 
-    justify-content: space-between;
-  }
-
-
-  .approach-together span {
-    font-size: 52px;
-  }
-
+@media (prefers-reduced-motion: reduce) {
+	.approach-card,
+	.approach-button,
+	.approach-arrow {
+		transition: none;
+	}
 }
