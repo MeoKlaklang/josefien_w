@@ -28,7 +28,7 @@ export default async function handler(req, res) {
 
 			// TIJDELIJK TESTADRES
 			// Dit is het adres dat Resend zelf in jouw voorbeeld gaf.
-			to: ["klaklang.m@outlook.com"],
+			to: ["info@dejowa.be"],
 
 			// Wanneer je op "Beantwoorden" klikt,
 			// antwoord je rechtstreeks naar de bezoeker.

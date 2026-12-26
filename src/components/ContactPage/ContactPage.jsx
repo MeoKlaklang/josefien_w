@@ -140,11 +140,11 @@ function ContactPage() {
 									<h3>Praktijk</h3>
 
 									<p>
-										[Naam praktijk]
+										De Jowa
 										<br />
-										[Straat + nummer]
+										Mechelsesteenweg 500 A
 										<br />
-										[Postcode] Herent
+										3020 Herent
 									</p>
 								</div>
 							</div>

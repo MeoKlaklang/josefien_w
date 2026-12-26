@@ -23,7 +23,7 @@ function AppointmentPage() {
 
 	const selectedAppointment = appointmentTypes.find((item) => item.id === selectedType);
 
-	const googleBookingUrl = "https://calendar.app.google/SpS6LGukamrjzXyu6";
+	const googleBookingUrl = "https://calendar.app.google/RcFpepyB2gigaWE48";
 
 	const handleContinue = () => {
 		if (!selectedType) return;
